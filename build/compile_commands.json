@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build",
+  "command": "C:/msys64/ucrt64/bin/g++.exe -DUNICODE -D_UNICODE @CMakeFiles/Main.dir/includes_CXX.rsp -g -std=gnu++17 -march=native -O3 -o CMakeFiles/Main.dir/src/Blerpingtonsonion.cpp.obj -c \"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/src/Blerpingtonsonion.cpp\"",
+  "file": "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/src/Blerpingtonsonion.cpp",
+  "output": "CMakeFiles/Main.dir/src/Blerpingtonsonion.cpp.obj"
+},
+{
+  "directory": "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build",
+  "command": "C:/msys64/ucrt64/bin/g++.exe -DUNICODE -D_UNICODE @CMakeFiles/Main.dir/includes_CXX.rsp -g -std=gnu++17 -march=native -O3 -o CMakeFiles/Main.dir/src/stb.cpp.obj -c \"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/src/stb.cpp\"",
+  "file": "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/src/stb.cpp",
+  "output": "CMakeFiles/Main.dir/src/stb.cpp.obj"
+}
+]

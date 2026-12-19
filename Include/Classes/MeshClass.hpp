@@ -29,16 +29,4 @@ class Mesh {
         
 };
 
-template <typename VectorType>
-class TexturedMesh : public Mesh {
-    public:
-        // Properties
-        vector<unsigned char*> Textures;
-        
-        
-    private:
-        
-};
-
-
 #endif
