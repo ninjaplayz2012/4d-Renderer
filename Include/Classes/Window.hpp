@@ -12,7 +12,7 @@ class Window {
         HBITMAP Bitmap = nullptr;
         uint32_t* Pixels = nullptr;
         
-        int Width = 800, Height = 600;
+        UINT Width = 800, Height = 600;
         HWND WindowHandle;
         WNDCLASS WindowClass{};
         HINSTANCE InstanceHandle;
@@ -67,6 +67,13 @@ class Window {
                     InitBitmap();
                     return 0;
                 }
+                case WM_SIZE: {
+                    Width  = LOWORD(lParam);
+                    Height = HIWORD(lParam);
+                    
+                    if (wParam == SIZE_MINIMIZED) return 0;
+                    return DefWindowProc(ProcWindowHandle, Msg, wParam, lParam);
+                }
                 case WM_PAINT: {
                     PAINTSTRUCT ps;
                     HDC HandleToDeviceContext = BeginPaint(ProcWindowHandle, &ps);
@@ -113,9 +120,9 @@ class Window {
             
             for (int y = 0; y < Height; ++y) {
                 for (int x = 0; x < Width; ++x) {
-                    uint8_t R = static_cast<uint8_t>((x * 255) / Width);
-                    uint8_t G = static_cast<uint8_t>((y * 255) / Height);
-                    uint8_t B = 128;
+                    uint8_t R = 0;
+                    uint8_t G = 0;
+                    uint8_t B = 0;
                     Pixels[y * Width + x] = (R << 16) | (G << 8) | B;
                 }
             }
