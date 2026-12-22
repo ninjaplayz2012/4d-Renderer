@@ -1,0 +1,43 @@
+// Libraries
+#include "glm/glm.hpp"
+#include <cmath>
+using glm::vec3, std::min, std::max;
+
+// Constants
+static constexpr float Epsilon = 1e-6f;
+
+// Utils
+namespace VectorUtilities {
+    float Cross2D(const vec3& A, const vec3& B, const vec3& C) {
+        vec3 AB = B - A;
+        vec3 AC = C - A;
+        return AB.x * AC.y - AB.y * AC.x;
+    }
+}
+
+struct Triangle {
+    int32_t X[3], Y[3];
+    int64_t Area2;
+    int32_t MinX, MinY, MaxX, MaxY;
+    uint32_t Color;
+};
+
+namespace TriangleUtilities { 
+    bool BuildTriangle(const vec3& First, const vec3& Second, const vec3& Third, uint32_t Color, int Width, int Height, Triangle& TriangleObject) {
+        const vec3* Points[3] = { &First, &Second, &Third };
+        for (int i = 0; i < 3; i++) { TriangleObject.X[i] = (int32_t)Points[i]->x; TriangleObject.Y[i] = (int32_t)Points[i]->y; }
+        
+        TriangleObject.Area2 = (int64_t)(TriangleObject.X[1] - TriangleObject.X[0]) * (TriangleObject.Y[2] - TriangleObject.Y[0]) - (int64_t)(TriangleObject.Y[1] - TriangleObject.Y[0]) * (TriangleObject.X[2] - TriangleObject.X[0]);
+        if (TriangleObject.Area2 == 0) return false;
+        if (TriangleObject.Area2 < 0) { std::swap(TriangleObject.Y[1], TriangleObject.Y[2]); TriangleObject.Area2 = -TriangleObject.Area2; }
+        
+        TriangleObject.MinX = max(0,          (min(TriangleObject.X[0], min(TriangleObject.X[1], TriangleObject.X[2])) + 127) >> 8);
+        TriangleObject.MaxX = min(Width - 1 , (max(TriangleObject.X[0], max(TriangleObject.X[1], TriangleObject.X[2])) - 128) >> 8);
+        TriangleObject.MinY = max(0,          (min(TriangleObject.Y[0], min(TriangleObject.Y[1], TriangleObject.Y[2])) + 127) >> 8);
+        TriangleObject.MaxY = min(Height - 1, (max(TriangleObject.Y[0], max(TriangleObject.Y[1], TriangleObject.Y[2])) - 128) >> 8);
+        
+        TriangleObject.Color = Color;
+        
+        return TriangleObject.MinX <= TriangleObject.MaxX && TriangleObject.MinY <= TriangleObject.MaxY;
+    }
+}

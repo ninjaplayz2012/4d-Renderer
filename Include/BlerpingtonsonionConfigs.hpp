@@ -1,6 +1,7 @@
 #pragma once
 // Main Includes
 #include <iostream>
+#include <stdexcept>
 
 // Class Includes
 #include "Classes/MeshClass.hpp"

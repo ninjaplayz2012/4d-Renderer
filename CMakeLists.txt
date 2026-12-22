@@ -24,8 +24,10 @@ set_target_properties(Main PROPERTIES
     CUDA_SEPARABLE_COMPILATION ON
 )
 
-target_include_directories(Main PRIVATE include "C:/")
-target_include_directories(Main PRIVATE include "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/")
+target_include_directories(Main PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Include"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Libraries"
+)
 
 if(MSVC)
     target_compile_options(Main PRIVATE 
@@ -44,4 +46,5 @@ target_link_libraries(Main PRIVATE
     gdi32 
     gdiplus 
     CUDA::cudart
+    msimg32
 )

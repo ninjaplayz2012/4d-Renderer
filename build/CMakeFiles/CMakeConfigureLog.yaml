@@ -120,7 +120,7 @@ events:
       The output was:
       0
       MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
-      Build started 12/19/2026 8:14:02 PM.
+      Build started 12/21/2026 11:47:11 PM.
       
       Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -149,7 +149,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.96
+      Time Elapsed 00:00:00.83
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -1185,7 +1185,7 @@ events:
       The output was:
       0
       MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
-      Build started 12/19/2026 8:14:03 PM.
+      Build started 12/21/2026 11:47:12 PM.
       
       Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -1214,7 +1214,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:00.65
+      Time Elapsed 00:00:00.88
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -2600,7 +2600,7 @@ events:
       The output was:
       0
       MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
-      Build started 12/19/2026 8:14:04 PM.
+      Build started 12/21/2026 11:47:14 PM.
       
       Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -2616,7 +2616,7 @@ events:
       CudaBuildCore:
         Compiling CUDA source file CMakeCUDACompilerId.cu...
         Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug".
-        cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp9996282d74ce4ce5a29f8e03f000a560.cmd"
+        cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp1c321a8345164313ad3eb5e6089650ef.cmd"
         "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe" -gencode=arch=compute_75,code=\\"sm_75,compute_75\\" --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu   -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"  -G   --keep-dir CompilerIdCUDA\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -v -allow-unsupported-compiler -g  -D_MBCS -Xcompiler "/EHsc /W0 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdDebug\\vc145.pdb" -o "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug\\CMakeCUDACompilerId.cu.obj" "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CMakeCUDACompilerId.cu"
         
         C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe" -gencode=arch=compute_75,code=\\"sm_75,compute_75\\" --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu   -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"  -G   --keep-dir CompilerIdCUDA\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -v -allow-unsupported-compiler -g  -D_MBCS -Xcompiler "/EHsc /W0 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdDebug\\vc145.pdb" -o "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug\\CMakeCUDACompilerId.cu.obj" "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CMakeCUDACompilerId.cu" 
@@ -2674,7 +2674,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:03.03
+      Time Elapsed 00:00:03.07
       
       
       Compilation of the CUDA compiler identification source "CMakeCUDACompilerId.cu" produced "CompilerIdCUDA.exe"
@@ -3015,7 +3015,7 @@ events:
         found 'INCLUDES=' string: ["-IC:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin/../include" "-IC:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin/../include/cccl"  ]
         found 'SYSTEM_INCLUDES=' string: []
         considering line: [MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework]
-        considering line: [Build started 12/19/2026 8:14:04 PM.]
+        considering line: [Build started 12/21/2026 11:47:14 PM.]
         considering line: [Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA.vcxproj" on node 1 (default targets).]
         considering line: [PrepareForBuild:]
         considering line: [  Creating directory "Debug\\".]
@@ -3030,7 +3030,7 @@ events:
         considering line: [CudaBuildCore:]
         considering line: [  Compiling CUDA source file CMakeCUDACompilerId.cu...]
         considering line: [  Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug".]
-        considering line: [  cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp9996282d74ce4ce5a29f8e03f000a560.cmd"]
+        considering line: [  cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp1c321a8345164313ad3eb5e6089650ef.cmd"]
         considering line: [  "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe" -gencode=arch=compute_75,code=\\"sm_75,compute_75\\" --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu   -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"  -G   --keep-dir CompilerIdCUDA\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -v -allow-unsupported-compiler -g  -D_MBCS -Xcompiler "/EHsc /W0 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdDebug\\vc145.pdb" -o "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug\\CMakeCUDACompilerId.cu.obj" "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CMakeCUDACompilerId.cu"]
         considering line: [  ]
         considering line: [  C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe" -gencode=arch=compute_75,code=\\"sm_75,compute_75\\" --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu   -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"  -G   --keep-dir CompilerIdCUDA\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -v -allow-unsupported-compiler -g  -D_MBCS -Xcompiler "/EHsc /W0 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdDebug\\vc145.pdb" -o "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug\\CMakeCUDACompilerId.cu.obj" "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CMakeCUDACompilerId.cu" ]
@@ -3068,7 +3068,7 @@ events:
         considering line: [Build succeeded.]
         considering line: [    0 Warning(s)]
         considering line: [    0 Error(s)]
-        considering line: [Time Elapsed 00:00:03.03]
+        considering line: [Time Elapsed 00:00:03.07]
         considering line: []
       
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
@@ -3113,7 +3113,7 @@ events:
         found 'INCLUDES=' string: ["-IC:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin/../include" "-IC:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin/../include/cccl"  ]
         found 'SYSTEM_INCLUDES=' string: []
         considering line: [MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework]
-        considering line: [Build started 12/19/2026 8:14:04 PM.]
+        considering line: [Build started 12/21/2026 11:47:14 PM.]
         considering line: [Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA.vcxproj" on node 1 (default targets).]
         considering line: [PrepareForBuild:]
         considering line: [  Creating directory "Debug\\".]
@@ -3128,7 +3128,7 @@ events:
         considering line: [CudaBuildCore:]
         considering line: [  Compiling CUDA source file CMakeCUDACompilerId.cu...]
         considering line: [  Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug".]
-        considering line: [  cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp9996282d74ce4ce5a29f8e03f000a560.cmd"]
+        considering line: [  cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp1c321a8345164313ad3eb5e6089650ef.cmd"]
         considering line: [  "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe" -gencode=arch=compute_75,code=\\"sm_75,compute_75\\" --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu   -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"  -G   --keep-dir CompilerIdCUDA\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -v -allow-unsupported-compiler -g  -D_MBCS -Xcompiler "/EHsc /W0 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdDebug\\vc145.pdb" -o "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug\\CMakeCUDACompilerId.cu.obj" "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CMakeCUDACompilerId.cu"]
         considering line: [  ]
         considering line: [  C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe" -gencode=arch=compute_75,code=\\"sm_75,compute_75\\" --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu   -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"  -G   --keep-dir CompilerIdCUDA\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -v -allow-unsupported-compiler -g  -D_MBCS -Xcompiler "/EHsc /W0 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdDebug\\vc145.pdb" -o "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CompilerIdCUDA\\x64\\Debug\\CMakeCUDACompilerId.cu.obj" "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\4.4.0\\CompilerIdCUDA\\CMakeCUDACompilerId.cu" ]
@@ -3166,7 +3166,7 @@ events:
         considering line: [Build succeeded.]
         considering line: [    0 Warning(s)]
         considering line: [    0 Error(s)]
-        considering line: [Time Elapsed 00:00:03.03]
+        considering line: [Time Elapsed 00:00:03.07]
         considering line: []
       
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
@@ -3397,8 +3397,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv"
-      binary: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv"
+      source: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd"
+      binary: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd"
     cmakeVariables:
       CMAKE_CUDA_ARCHITECTURES: "75"
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
@@ -3410,39 +3410,39 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv'
+        Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f8ee0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7079a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
-        Build started 12/19/2026 8:14:08 PM.
+        Build started 12/21/2026 11:47:18 PM.
         
-        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wx28yv\\cmTC_f8ee0.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1y8yd\\cmTC_7079a.vcxproj" on node 1 (default targets).
         PrepareForBuild:
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wx28yv\\Debug\\".
-          Creating directory "cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.tlog\\".
+          Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1y8yd\\Debug\\".
+          Creating directory "cmTC_7079a.dir\\Debug\\cmTC_7079a.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.tlog\\unsuccessfulbuild".
+          Creating "cmTC_7079a.dir\\Debug\\cmTC_7079a.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_7079a.dir\\Debug\\cmTC_7079a.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_f8ee0.dir\\Debug\\\\" /Fd"cmTC_f8ee0.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_7079a.dir\\Debug\\\\" /Fd"cmTC_7079a.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_f8ee0.dir\\Debug\\\\" /Fd"cmTC_f8ee0.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_7079a.dir\\Debug\\\\" /Fd"cmTC_7079a.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wx28yv\\Debug\\cmTC_f8ee0.exe" /INCREMENTAL /ILK:"cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv/Debug/cmTC_f8ee0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv/Debug/cmTC_f8ee0.lib" /MACHINE:X64  /machine:x64 cmTC_f8ee0.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_f8ee0.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wx28yv\\Debug\\cmTC_f8ee0.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1y8yd\\Debug\\cmTC_7079a.exe" /INCREMENTAL /ILK:"cmTC_7079a.dir\\Debug\\cmTC_7079a.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd/Debug/cmTC_7079a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd/Debug/cmTC_7079a.lib" /MACHINE:X64  /machine:x64 cmTC_7079a.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_7079a.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1y8yd\\Debug\\cmTC_7079a.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.tlog\\unsuccessfulbuild".
-          Touching "cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.tlog\\cmTC_f8ee0.lastbuildstate".
-        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wx28yv\\cmTC_f8ee0.vcxproj" (default targets).
+          Deleting file "cmTC_7079a.dir\\Debug\\cmTC_7079a.tlog\\unsuccessfulbuild".
+          Touching "cmTC_7079a.dir\\Debug\\cmTC_7079a.tlog\\cmTC_7079a.lastbuildstate".
+        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1y8yd\\cmTC_7079a.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.66
+        Time Elapsed 00:00:00.91
         
       exitCode: 0
   -
@@ -3455,7 +3455,7 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wx28yv\\Debug\\cmTC_f8ee0.exe" /INCREMENTAL /ILK:"cmTC_f8ee0.dir\\Debug\\cmTC_f8ee0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv/Debug/cmTC_f8ee0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wx28yv/Debug/cmTC_f8ee0.lib" /MACHINE:X64  /machine:x64 cmTC_f8ee0.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1y8yd\\Debug\\cmTC_7079a.exe" /INCREMENTAL /ILK:"cmTC_7079a.dir\\Debug\\cmTC_7079a.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd/Debug/cmTC_7079a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-k1y8yd/Debug/cmTC_7079a.lib" /MACHINE:X64  /machine:x64 cmTC_7079a.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe]
         linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX86/x64/link.exe 
         implicit libs: []
         implicit objs: []
@@ -3483,8 +3483,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4"
-      binary: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4"
+      source: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596"
+      binary: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596"
     cmakeVariables:
       CMAKE_CUDA_ARCHITECTURES: "75"
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
@@ -3495,39 +3495,39 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4'
+        Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ea20c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_260c8.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
-        Build started 12/19/2026 8:14:09 PM.
+        Build started 12/21/2026 11:47:20 PM.
         
-        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tqb7h4\\cmTC_ea20c.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zn596\\cmTC_260c8.vcxproj" on node 1 (default targets).
         PrepareForBuild:
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tqb7h4\\Debug\\".
-          Creating directory "cmTC_ea20c.dir\\Debug\\cmTC_ea20c.tlog\\".
+          Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zn596\\Debug\\".
+          Creating directory "cmTC_260c8.dir\\Debug\\cmTC_260c8.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_ea20c.dir\\Debug\\cmTC_ea20c.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_ea20c.dir\\Debug\\cmTC_ea20c.tlog\\unsuccessfulbuild".
+          Creating "cmTC_260c8.dir\\Debug\\cmTC_260c8.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_260c8.dir\\Debug\\cmTC_260c8.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ea20c.dir\\Debug\\\\" /Fd"cmTC_ea20c.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_260c8.dir\\Debug\\\\" /Fd"cmTC_260c8.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ea20c.dir\\Debug\\\\" /Fd"cmTC_ea20c.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_260c8.dir\\Debug\\\\" /Fd"cmTC_260c8.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tqb7h4\\Debug\\cmTC_ea20c.exe" /INCREMENTAL /ILK:"cmTC_ea20c.dir\\Debug\\cmTC_ea20c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4/Debug/cmTC_ea20c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4/Debug/cmTC_ea20c.lib" /MACHINE:X64  /machine:x64 cmTC_ea20c.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_ea20c.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tqb7h4\\Debug\\cmTC_ea20c.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zn596\\Debug\\cmTC_260c8.exe" /INCREMENTAL /ILK:"cmTC_260c8.dir\\Debug\\cmTC_260c8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596/Debug/cmTC_260c8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596/Debug/cmTC_260c8.lib" /MACHINE:X64  /machine:x64 cmTC_260c8.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_260c8.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zn596\\Debug\\cmTC_260c8.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_ea20c.dir\\Debug\\cmTC_ea20c.tlog\\unsuccessfulbuild".
-          Touching "cmTC_ea20c.dir\\Debug\\cmTC_ea20c.tlog\\cmTC_ea20c.lastbuildstate".
-        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tqb7h4\\cmTC_ea20c.vcxproj" (default targets).
+          Deleting file "cmTC_260c8.dir\\Debug\\cmTC_260c8.tlog\\unsuccessfulbuild".
+          Touching "cmTC_260c8.dir\\Debug\\cmTC_260c8.tlog\\cmTC_260c8.lastbuildstate".
+        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zn596\\cmTC_260c8.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.63
+        Time Elapsed 00:00:00.91
         
       exitCode: 0
   -
@@ -3540,7 +3540,7 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tqb7h4\\Debug\\cmTC_ea20c.exe" /INCREMENTAL /ILK:"cmTC_ea20c.dir\\Debug\\cmTC_ea20c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4/Debug/cmTC_ea20c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-tqb7h4/Debug/cmTC_ea20c.lib" /MACHINE:X64  /machine:x64 cmTC_ea20c.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5zn596\\Debug\\cmTC_260c8.exe" /INCREMENTAL /ILK:"cmTC_260c8.dir\\Debug\\cmTC_260c8.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596/Debug/cmTC_260c8.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5zn596/Debug/cmTC_260c8.lib" /MACHINE:X64  /machine:x64 cmTC_260c8.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe]
         linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX86/x64/link.exe 
         implicit libs: []
         implicit objs: []
@@ -3568,8 +3568,8 @@ events:
     checks:
       - "Detecting CUDA compiler ABI info"
     directories:
-      source: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc"
-      binary: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc"
+      source: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr"
+      binary: "C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr"
     cmakeVariables:
       CMAKE_CUDA_ARCHITECTURES: "75"
       CMAKE_CUDA_FLAGS: "-D_WINDOWS -Xcompiler=\" /EHsc\""
@@ -3581,65 +3581,65 @@ events:
       variable: "CMAKE_CUDA_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc'
+        Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_1b7d1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_74ec7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework
-        Build started 12/19/2026 8:14:10 PM.
+        Build started 12/21/2026 11:47:21 PM.
         
-        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" on node 1 (default targets).
+        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" on node 1 (default targets).
         PrepareForBuild:
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\".
-          Creating directory "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\".
+          Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\".
+          Creating directory "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\unsuccessfulbuild".
+          Creating "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\unsuccessfulbuild".
         AddCudaCompileDeps:
           C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\cl.exe /E /nologo /showIncludes /TP /D__CUDACC__ /D__CUDACC_VER_MAJOR__=13 /D__CUDACC_VER_MINOR__=5 /D_WINDOWS /D_MBCS /DCMAKE_INTDIR="Debug" /D_MBCS /DCMAKE_INTDIR="Debug" /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\x64" /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" /I. /FIcuda_runtime.h /c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu" 
-        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (1) is building "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (1:2) on node 1 (CudaBuildCore target(s)).
+        Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (1) is building "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (1:2) on node 1 (CudaBuildCore target(s)).
         CudaBuildCore:
           Compiling CUDA source file ..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu...
-          cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp396ac6e872ff425885d1ec23ef2388fb.cmd"
-          "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_1b7d1\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75,code=[compute_75,sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_1b7d1.dir\\Debug\\vc145.pdb" -o cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu"
+          cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp34f5f39422124cb58e8222606a07d501.cmd"
+          "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_74ec7\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75,code=[compute_75,sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_74ec7.dir\\Debug\\vc145.pdb" -o cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu"
           
-          C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_1b7d1\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75,code=[compute_75,sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_1b7d1.dir\\Debug\\vc145.pdb" -o cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu" 
-        cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
+          C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_74ec7\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75,code=[compute_75,sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_74ec7.dir\\Debug\\vc145.pdb" -o cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu" 
+        cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
           CMakeCUDACompilerABI.cu
-        cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
+        cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
           CMakeCUDACompilerABI.cu
           CMakeCUDACompilerABI.cu
-        cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
-        C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
-        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (CudaBuildCore target(s)).
+        cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
+        C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
+        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (CudaBuildCore target(s)).
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\cmTC_1b7d1.exe" /INCREMENTAL /ILK:"cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.ilk" /NOLOGO /LIBPATH:"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\lib\\x64" cudadevrt.lib cudart_static.lib cudart_static.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc/Debug/cmTC_1b7d1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc/Debug/cmTC_1b7d1.lib" /MACHINE:X64  /machine:x64 -v cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj
-        LINK : warning LNK4044: unrecognized option '/v'; ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
-          cmTC_1b7d1.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\cmTC_1b7d1.exe
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\cmTC_74ec7.exe" /INCREMENTAL /ILK:"cmTC_74ec7.dir\\Debug\\cmTC_74ec7.ilk" /NOLOGO /LIBPATH:"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\lib\\x64" cudadevrt.lib cudart_static.lib cudart_static.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr/Debug/cmTC_74ec7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr/Debug/cmTC_74ec7.lib" /MACHINE:X64  /machine:x64 -v cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj
+        LINK : warning LNK4044: unrecognized option '/v'; ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
+          cmTC_74ec7.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\cmTC_74ec7.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\unsuccessfulbuild".
-          Touching "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\cmTC_1b7d1.lastbuildstate".
-        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (default targets).
+          Deleting file "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\unsuccessfulbuild".
+          Touching "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\cmTC_74ec7.lastbuildstate".
+        Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (default targets).
         
         Build succeeded.
         
-        "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (default target) (1) ->
-        "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (CudaBuildCore target) (1:2) ->
+        "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (default target) (1) ->
+        "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (CudaBuildCore target) (1:2) ->
         (CudaBuildCore target) -> 
-          cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
-          cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
-          cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
-          C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
+          cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
+          cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
+          cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
+          C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
         
         
-        "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (default target) (1) ->
+        "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (default target) (1) ->
         (Link target) -> 
-          LINK : warning LNK4044: unrecognized option '/v'; ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]
+          LINK : warning LNK4044: unrecognized option '/v'; ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]
         
             5 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:02.75
+        Time Elapsed 00:00:02.73
         
       exitCode: 0
   -
@@ -3663,68 +3663,68 @@ events:
       Parsed CUDA implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc']
+        ignore line: [Change Dir: 'C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr']
         ignore line: []
-        ignore line: [Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_1b7d1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n]
+        ignore line: [Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_74ec7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n]
         ignore line: [MSBuild version 18.13.2-1.26607.2+b9476667e for .NET Framework]
-        ignore line: [Build started 12/19/2026 8:14:10 PM.]
+        ignore line: [Build started 12/21/2026 11:47:21 PM.]
         ignore line: []
-        ignore line: [Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" on node 1 (default targets).]
+        ignore line: [Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" on node 1 (default targets).]
         ignore line: [PrepareForBuild:]
         ignore line: [  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.]
-        ignore line: [  Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\".]
-        ignore line: [  Creating directory "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\".]
+        ignore line: [  Creating directory "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\".]
+        ignore line: [  Creating directory "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\".]
         ignore line: [InitializeBuildStatus:]
-        ignore line: [  Creating "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.]
-        ignore line: [  Touching "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\unsuccessfulbuild".]
+        ignore line: [  Creating "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.]
+        ignore line: [  Touching "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\unsuccessfulbuild".]
         ignore line: [AddCudaCompileDeps:]
         ignore line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\cl.exe /E /nologo /showIncludes /TP /D__CUDACC__ /D__CUDACC_VER_MAJOR__=13 /D__CUDACC_VER_MINOR__=5 /D_WINDOWS /D_MBCS /DCMAKE_INTDIR="Debug" /D_MBCS /DCMAKE_INTDIR="Debug" /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\x64" /I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include" /I. /FIcuda_runtime.h /c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu" ]
-        ignore line: [Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (1) is building "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (1:2) on node 1 (CudaBuildCore target(s)).]
+        ignore line: [Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (1) is building "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (1:2) on node 1 (CudaBuildCore target(s)).]
         ignore line: [CudaBuildCore:]
         ignore line: [  Compiling CUDA source file ..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu...]
-        ignore line: [  cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp396ac6e872ff425885d1ec23ef2388fb.cmd"]
-        ignore line: [  "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_1b7d1\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75 code=[compute_75 sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_1b7d1.dir\\Debug\\vc145.pdb" -o cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu"]
+        ignore line: [  cmd.exe /C "C:\\Users\\cleon\\AppData\\Local\\Temp\\tmp34f5f39422124cb58e8222606a07d501.cmd"]
+        ignore line: [  "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_74ec7\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75 code=[compute_75 sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_74ec7.dir\\Debug\\vc145.pdb" -o cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu"]
         ignore line: [  ]
-        ignore line: [  C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_1b7d1\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75 code=[compute_75 sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_1b7d1.dir\\Debug\\vc145.pdb" -o cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu" ]
-        ignore line: [cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
+        ignore line: [  C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr>"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\nvcc.exe"  --use-local-env -ccbin "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64" -x cu    -I"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\include"     --keep-dir cmTC_74ec7\\x64\\Debug  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler --generate-code=arch=compute_75 code=[compute_75 sm_75] -Xcompiler="/EHsc -Zi -Ob0 -v" -g  -D_WINDOWS -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -D_MBCS -D"CMAKE_INTDIR=\\"Debug\\"" -Xcompiler "/EHsc /W1 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdcmTC_74ec7.dir\\Debug\\vc145.pdb" -o cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCUDACompilerABI.cu" ]
+        ignore line: [cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
         ignore line: [  CMakeCUDACompilerABI.cu]
-        ignore line: [cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
+        ignore line: [cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
         ignore line: [  CMakeCUDACompilerABI.cu]
         ignore line: [  CMakeCUDACompilerABI.cu]
-        ignore line: [cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
-        ignore line: [C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
-        ignore line: [Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (CudaBuildCore target(s)).]
+        ignore line: [cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
+        ignore line: [C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
+        ignore line: [Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (CudaBuildCore target(s)).]
         ignore line: [Link:]
-        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\cmTC_1b7d1.exe" /INCREMENTAL /ILK:"cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.ilk" /NOLOGO /LIBPATH:"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\lib\\x64" cudadevrt.lib cudart_static.lib cudart_static.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc/Debug/cmTC_1b7d1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc/Debug/cmTC_1b7d1.lib" /MACHINE:X64  /machine:x64 -v cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe]
-        ignore line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\cmTC_1b7d1.exe" /INCREMENTAL /ILK:"cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.ilk" /NOLOGO /LIBPATH:"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\lib\\x64" cudadevrt.lib cudart_static.lib cudart_static.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc/Debug/cmTC_1b7d1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-s6lwkc/Debug/cmTC_1b7d1.lib" /MACHINE:X64  /machine:x64 -v cmTC_1b7d1.dir\\Debug\\CMakeCUDACompilerABI.obj]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\cmTC_74ec7.exe" /INCREMENTAL /ILK:"cmTC_74ec7.dir\\Debug\\cmTC_74ec7.ilk" /NOLOGO /LIBPATH:"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\lib\\x64" cudadevrt.lib cudart_static.lib cudart_static.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr/Debug/cmTC_74ec7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr/Debug/cmTC_74ec7.lib" /MACHINE:X64  /machine:x64 -v cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe]
+        ignore line: [  C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64\\link.exe /OUT:"C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\cmTC_74ec7.exe" /INCREMENTAL /ILK:"cmTC_74ec7.dir\\Debug\\cmTC_74ec7.ilk" /NOLOGO /LIBPATH:"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\lib\\x64" cudadevrt.lib cudart_static.lib cudart_static.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr/Debug/cmTC_74ec7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/cleon/OneDrive/Documents/Coding/Cs/C++/Projects/4d Renderer/build/CMakeFiles/CMakeScratch/TryCompile-4dzgkr/Debug/cmTC_74ec7.lib" /MACHINE:X64  /machine:x64 -v cmTC_74ec7.dir\\Debug\\CMakeCUDACompilerABI.obj]
         ignore line: [LINK : warning LNK4044: unrecognized option '/v']
-        ignore line: [ ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
-        ignore line: [  cmTC_1b7d1.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\Debug\\cmTC_1b7d1.exe]
+        ignore line: [ ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
+        ignore line: [  cmTC_74ec7.vcxproj -> C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\Debug\\cmTC_74ec7.exe]
         ignore line: [FinalizeBuildStatus:]
-        ignore line: [  Deleting file "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\unsuccessfulbuild".]
-        ignore line: [  Touching "cmTC_1b7d1.dir\\Debug\\cmTC_1b7d1.tlog\\cmTC_1b7d1.lastbuildstate".]
-        ignore line: [Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (default targets).]
+        ignore line: [  Deleting file "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\unsuccessfulbuild".]
+        ignore line: [  Touching "cmTC_74ec7.dir\\Debug\\cmTC_74ec7.tlog\\cmTC_74ec7.lastbuildstate".]
+        ignore line: [Done Building Project "C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (default targets).]
         ignore line: []
         ignore line: [Build succeeded.]
         ignore line: []
-        ignore line: ["C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (default target) (1) ->]
-        ignore line: ["C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (CudaBuildCore target) (1:2) ->]
+        ignore line: ["C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (default target) (1) ->]
+        ignore line: ["C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (CudaBuildCore target) (1:2) ->]
         ignore line: [(CudaBuildCore target) -> ]
-        ignore line: [  cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
-        ignore line: [  cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
-        ignore line: [  cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
-        ignore line: [  C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
+        ignore line: [  cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
+        ignore line: [  cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
+        ignore line: [  cl : Command line warning D9002: ignoring unknown option '-v' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
+        ignore line: [  C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerCUDAArch.h(10): warning C4305: 'return': truncation from 'int' to 'bool' [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
         ignore line: []
         ignore line: []
-        ignore line: ["C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj" (default target) (1) ->]
+        ignore line: ["C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj" (default target) (1) ->]
         ignore line: [(Link target) -> ]
         ignore line: [  LINK : warning LNK4044: unrecognized option '/v']
-        ignore line: [ ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s6lwkc\\cmTC_1b7d1.vcxproj]]
+        ignore line: [ ignored [C:\\Users\\cleon\\OneDrive\\Documents\\Coding\\Cs\\C++\\Projects\\4d Renderer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4dzgkr\\cmTC_74ec7.vcxproj]]
         ignore line: []
         ignore line: [    5 Warning(s)]
         ignore line: [    0 Error(s)]
         ignore line: []
-        ignore line: [Time Elapsed 00:00:02.75]
+        ignore line: [Time Elapsed 00:00:02.73]
         ignore line: []
         ignore line: []
         linker tool for 'CUDA': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/HostX86/x64/link.exe 
@@ -86104,313 +86104,4 @@ events:
         - "C:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8\\lib\\um\\x64"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\lib\\10.0.26100.0\\ucrt\\x64"
         - "C:\\Program Files (x86)\\Windows Kits\\10\\\\lib\\10.0.26100.0\\\\um\\x64"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindCUDAToolkit.cmake:1146 (find_path)"
-      - "CMakeLists.txt:11 (find_package)"
-    mode: "path"
-    variable: "CUDAToolkit_CUBLAS_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "cublas_v2.h"
-    candidate_directories:
-      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/"
-      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/cccl/"
-    found: "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/"
-    search_context:
-      ENV{PATH}:
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x86"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\VCPackages"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\TeamFoundation\\Team Explorer"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\bin\\Roslyn"
-        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Team Tools\\DiagnosticsHub\\Collector"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\\\MSBuild\\Current\\Bin\\amd64"
-        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\"
-        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\x64"
-        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin"
-        - "C:\\Program Files\\Meta Horizon\\Support\\oculus-runtime"
-        - "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.4.101-hotspot\\bin"
-        - "C:\\Program Files\\ImageMagick-7.1.2-Q16-HDRI"
-        - "C:\\VulkanSDK\\1.4.350.0\\Bin"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2026.4.1\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Users\\cleon\\.local\\bin"
-        - "C:\\Users\\cleon\\scoop\\apps\\luarocks\\current\\rocks\\bin"
-        - "C:\\Users\\cleon\\scoop\\shims"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\cleon\\AppData\\Local\\PowerToys\\DSCModules\\"
-        - "C:\\Users\\cleon\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Users\\cleon\\AppData\\Local\\Python\\bin"
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:\\Users\\cleon\\AppData\\Local\\bin\\NASM"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg.Essentials_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-essentials_build\\bin"
-        - "C:\\Users\\cleon\\.dotnet\\tools"
-        - "C:\\opencv\\build\\x64\\vc16\\bin"
-        - "C:\\Users\\cleon\\OneDrive\\Documents\\Lua"
-        - "C:\\Users\\cleon\\OneDrive\\Documents\\luarocks-3.13.0-windows-64"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Lune.Lune_Microsoft.Winget.Source_8wekyb3d8bbwe"
-        - "C:\\Users\\cleon\\AppData\\Local\\spicetify"
-        - "C:\\luau"
-        - "C:\\Users\\cleon\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
-        - "C:\\Users\\cleon\\.dotnet\\tools"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files/4D-Renderer"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files/4D-Renderer"
-      ENV{INCLUDE}:
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\ATLMFC\\include"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\VS\\include"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8\\include\\um"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindCUDAToolkit.cmake:1146 (find_path)"
-      - "CMakeLists.txt:11 (find_package)"
-    mode: "path"
-    variable: "CUDAToolkit_CUBLAS_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "cublas_v2.h"
-    candidate_directories:
-      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/"
-      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/cccl/"
-    found: "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/"
-    search_context:
-      ENV{PATH}:
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x86"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\VCPackages"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\TeamFoundation\\Team Explorer"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\bin\\Roslyn"
-        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Team Tools\\DiagnosticsHub\\Collector"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\\\MSBuild\\Current\\Bin\\amd64"
-        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\"
-        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\x64"
-        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin"
-        - "C:\\Program Files\\Meta Horizon\\Support\\oculus-runtime"
-        - "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.4.101-hotspot\\bin"
-        - "C:\\Program Files\\ImageMagick-7.1.2-Q16-HDRI"
-        - "C:\\VulkanSDK\\1.4.350.0\\Bin"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2026.4.1\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Users\\cleon\\.local\\bin"
-        - "C:\\Users\\cleon\\scoop\\apps\\luarocks\\current\\rocks\\bin"
-        - "C:\\Users\\cleon\\scoop\\shims"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\cleon\\AppData\\Local\\PowerToys\\DSCModules\\"
-        - "C:\\Users\\cleon\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Users\\cleon\\AppData\\Local\\Python\\bin"
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:\\Users\\cleon\\AppData\\Local\\bin\\NASM"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg.Essentials_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-essentials_build\\bin"
-        - "C:\\Users\\cleon\\.dotnet\\tools"
-        - "C:\\opencv\\build\\x64\\vc16\\bin"
-        - "C:\\Users\\cleon\\OneDrive\\Documents\\Lua"
-        - "C:\\Users\\cleon\\OneDrive\\Documents\\luarocks-3.13.0-windows-64"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Lune.Lune_Microsoft.Winget.Source_8wekyb3d8bbwe"
-        - "C:\\Users\\cleon\\AppData\\Local\\spicetify"
-        - "C:\\luau"
-        - "C:\\Users\\cleon\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
-        - "C:\\Users\\cleon\\.dotnet\\tools"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files/4D-Renderer"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files/4D-Renderer"
-      ENV{INCLUDE}:
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\ATLMFC\\include"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\VS\\include"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8\\include\\um"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindCUDAToolkit.cmake:1146 (find_path)"
-      - "CMakeLists.txt:11 (find_package)"
-    mode: "path"
-    variable: "CUDAToolkit_CUBLAS_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "cublas_v2.h"
-    candidate_directories:
-      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/"
-      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/cccl/"
-    found: "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/include/"
-    search_context:
-      ENV{PATH}:
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x64"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX86\\x86"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\VCPackages"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\TeamFoundation\\Team Explorer"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\bin\\Roslyn"
-        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Team Tools\\DiagnosticsHub\\Collector"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\\\MSBuild\\Current\\Bin\\amd64"
-        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\Tools\\"
-        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin\\x64"
-        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v13.5\\bin"
-        - "C:\\Program Files\\Meta Horizon\\Support\\oculus-runtime"
-        - "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.4.101-hotspot\\bin"
-        - "C:\\Program Files\\ImageMagick-7.1.2-Q16-HDRI"
-        - "C:\\VulkanSDK\\1.4.350.0\\Bin"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2026.4.1\\"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
-        - "C:\\Users\\cleon\\.local\\bin"
-        - "C:\\Users\\cleon\\scoop\\apps\\luarocks\\current\\rocks\\bin"
-        - "C:\\Users\\cleon\\scoop\\shims"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\cleon\\AppData\\Local\\PowerToys\\DSCModules\\"
-        - "C:\\Users\\cleon\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Users\\cleon\\AppData\\Local\\Python\\bin"
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:\\Users\\cleon\\AppData\\Local\\bin\\NASM"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg.Essentials_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-essentials_build\\bin"
-        - "C:\\Users\\cleon\\.dotnet\\tools"
-        - "C:\\opencv\\build\\x64\\vc16\\bin"
-        - "C:\\Users\\cleon\\OneDrive\\Documents\\Lua"
-        - "C:\\Users\\cleon\\OneDrive\\Documents\\luarocks-3.13.0-windows-64"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Lune.Lune_Microsoft.Winget.Source_8wekyb3d8bbwe"
-        - "C:\\Users\\cleon\\AppData\\Local\\spicetify"
-        - "C:\\luau"
-        - "C:\\Users\\cleon\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\"
-        - "C:\\Users\\cleon\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
-        - "C:\\Users\\cleon\\.dotnet\\tools"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\vcpkg"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files/4D-Renderer"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/Program Files/CMake"
-        - "C:/Program Files/4D-Renderer"
-      ENV{INCLUDE}:
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\include"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.52.37025\\ATLMFC\\include"
-        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\VS\\include"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
-        - "C:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8\\include\\um"
 ...

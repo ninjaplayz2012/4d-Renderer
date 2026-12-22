@@ -9,6 +9,11 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <CudaCompile Include="..\src\Cuda\BatchTranform.cu">
+      <Filter>Source Files</Filter>
+    </CudaCompile>
+  </ItemGroup>
+  <ItemGroup>
     <CustomBuild Include="C:\Users\cleon\OneDrive\Documents\Coding\Cs\C++\Projects\4d Renderer\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
