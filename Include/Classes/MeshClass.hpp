@@ -30,10 +30,12 @@ class Mesh : public BaseMesh {
     public:
         // Data
         vector<VectorType> Vertices = {};
+        vector<uint32_t> VertexColors = {};
         
         // Properties
         VectorType Position = VectorType();                        // Position value
         TransformationType TransformMatrix = TransformationType(); // Transformation Value
+        
         
     protected:
         

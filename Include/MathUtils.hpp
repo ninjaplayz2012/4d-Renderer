@@ -26,6 +26,28 @@ namespace VectorUtilities {
     }
 }
 
+namespace MatrixUtilities {
+    void GenerateRotationMatrix(glm::mat3& Matrix, float Radians) {
+        const float Cos = std::cosf(Radians);
+        const float Sin = std::sinf(Radians);
+        
+        // Column 0
+        Matrix[0][0] = Cos;
+        Matrix[0][1] = Sin;
+        Matrix[0][2] = 0.0f;
+        
+        // Column 1
+        Matrix[1][0] = -Sin;
+        Matrix[1][1] = Cos;
+        Matrix[1][2] = 0.0f;
+        
+        // Column 2
+        Matrix[2][0] = 0.0f;
+        Matrix[2][1] = 0.0f;
+        Matrix[2][2] = 1.0f;
+    }
+}
+
 struct Triangle {
     int32_t X[3], Y[3];
     int64_t Area2;
