@@ -39,5 +39,5 @@ class Mesh : public BaseMesh {
         
 };
 
-Event<BaseMesh*> MeshTransformed("MeshTransformed");
-Event<BaseMesh*> MeshGeometryChanged("MeshChanged");
+Event<> MeshTransformed("MeshTransformed");
+Event<BaseMesh*> MeshGeometryChanged("MeshGeometryChanged");

@@ -5,6 +5,8 @@ using glm::vec3, std::min, std::max;
 
 // Constants
 static constexpr float Epsilon = 1e-6f;
+static constexpr double Pi  = 3.141592653589793;
+static constexpr double Tau = 2 * Pi;
 
 // Utils
 namespace VectorUtilities {
@@ -12,6 +14,15 @@ namespace VectorUtilities {
         vec3 AB = B - A;
         vec3 AC = C - A;
         return AB.x * AC.y - AB.y * AC.x;
+    }
+    
+    void CreateRegularPolygon(int Sides, UINT Size, vector<vec3>& Polygon, double StartAngle = -Pi / 2.0) {
+        Polygon.clear();
+        Polygon.resize(Sides);
+        for (int i = 0; i < Sides; i++) {
+            double Angle = StartAngle + (static_cast<double>(i) / static_cast<double>(Sides)) * Tau;
+            Polygon[i] = vec3(static_cast<float>(std::cos(Angle)) * static_cast<float>(Size), static_cast<float>(std::sin(Angle)) * static_cast<float>(Size), 0.0f);
+        }
     }
 }
 
@@ -29,7 +40,7 @@ namespace TriangleUtilities {
         
         TriangleObject.Area2 = (int64_t)(TriangleObject.X[1] - TriangleObject.X[0]) * (TriangleObject.Y[2] - TriangleObject.Y[0]) - (int64_t)(TriangleObject.Y[1] - TriangleObject.Y[0]) * (TriangleObject.X[2] - TriangleObject.X[0]);
         if (TriangleObject.Area2 == 0) return false;
-        if (TriangleObject.Area2 < 0) { std::swap(TriangleObject.Y[1], TriangleObject.Y[2]); TriangleObject.Area2 = -TriangleObject.Area2; }
+        if (TriangleObject.Area2 < 0) { std::swap(TriangleObject.X[1], TriangleObject.X[2]); std::swap(TriangleObject.Y[1], TriangleObject.Y[2]); TriangleObject.Area2 = -TriangleObject.Area2; }
         
         TriangleObject.MinX = max(0,          (min(TriangleObject.X[0], min(TriangleObject.X[1], TriangleObject.X[2])) + 127) >> 8);
         TriangleObject.MaxX = min(Width - 1 , (max(TriangleObject.X[0], max(TriangleObject.X[1], TriangleObject.X[2])) - 128) >> 8);

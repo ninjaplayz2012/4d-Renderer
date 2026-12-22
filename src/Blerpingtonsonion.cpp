@@ -21,19 +21,32 @@ int WINAPI wWinMain(HINSTANCE InstanceHandle, HINSTANCE PreviousInstanceHandle, 
     
     Renderer2D Renderer(RenderingWindow);
     
-    Mesh<vec3, mat3> Square;
-    Square.Vertices = { vec3(000, 000, 0), vec3(100, 000, 0), vec3(100, 100, 0), vec3(000, 100, 0) };
-    Square.MeshColor = Color(255, 255, 0);
-    Square.TransformMatrix = mat3(1.0f);
-    Square.Position = vec3(200, 200, 0);
+    Mesh<vec3, mat3> Polygon;
+    VectorUtilities::CreateRegularPolygon(5, 50, Polygon.Vertices);
+    Polygon.MeshColor = Color(255, 255, 255, 128);
+    Polygon.TransformMatrix = mat3(1.0f);
+    Polygon.Position = vec3(200, 200, 0);
+    
+    Mesh<vec3, mat3> Polygon2;
+    VectorUtilities::CreateRegularPolygon(6, 50, Polygon2.Vertices, 0);
+    Polygon2.MeshColor = Color(255, 255, 255, 128);
+    Polygon2.TransformMatrix = mat3(1.0f);
+    Polygon2.Position = vec3(200, 200, 0);
     
     double Time = 0.0;
     
-    Renderer.AddMesh(Square);
+    vector<Mesh<vec3, mat3>*> Polygons = {&Polygon, &Polygon2};
+    Renderer.AddMeshes(Polygons);
+    
     Renderer.RenderLoop([&](double DeltaTime){
         Time += DeltaTime;
-        Square.Position = vec3(static_cast<float>(cos(Time)) * 100.0f + 200.0f, static_cast<float>(sin(Time)) * 100.0f + 200.0f, 0.0f);
-        MeshTransformed.Fire(&Square);
+        Polygon.Position = vec3(static_cast<float>(cos(Time)) * 100.0f + 250.0f, static_cast<float>(sin(Time)) * 100.0f + 250.0f, 0.0f);
+        Polygon2.Position = vec3(static_cast<float>(-cos(Time)) * 100.0f + 250.0f, static_cast<float>(-sin(Time)) * 100.0f + 250.0f, 0.0f);
+        
+        Polygon.Changed = true;
+        Polygon2.Changed = true;
+        
+        MeshTransformed.Fire();
     });
     
     return 0;

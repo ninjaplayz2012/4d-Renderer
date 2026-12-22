@@ -48,7 +48,12 @@ inline void RasterizeTriangleBatches(uint32_t X, uint32_t Y, UINT Width, vector<
         int64_t E2 = EdgeFunction(C, A, PixelCenter);
         
         if ((E0 | E1 | E2) < 0) continue;
-        Bitmap[Y * Width + X] = TriangleObject.Color;
+        uint32_t Source = TriangleObject.Color, Destination = Bitmap[Y * Width + X];
+        uint32_t Alpha = Source >> 24, InverseAlpha = 255 - Alpha;
+        uint32_t Red = ((((Source >> 16) & 255) * Alpha) + (((Destination >> 16) & 255) * InverseAlpha) + 127) / 255;
+        uint32_t Green = ((((Source >> 8) & 255) * Alpha) + (((Destination >> 8) & 255) * InverseAlpha) + 127) / 255;
+        uint32_t Blue = (((Source & 255) * Alpha) + ((Destination & 255) * InverseAlpha) + 127) / 255;
+        Bitmap[Y * Width + X] = 0xFF000000 | (Red << 16) | (Green << 8) | Blue;
     }
 }
 
@@ -75,7 +80,7 @@ class BaseRenderer {
             ApplicationStage(MeshBatches, TransformedVertices);
             
             bool Transformed = false;
-            MeshTransformed.Connect([&Transformed](BaseMesh* MeshObject){ MeshObject->Changed = true; Transformed = true; });
+            MeshTransformed.Connect([&Transformed](){ Transformed = true; });
             MeshGeometryChanged.Connect([this](BaseMesh* MeshObject){ MeshObject->Changed = true; Triangulate(*static_cast<Mesh*>(MeshObject)); });
             
             UINT Width = 0, Height = 0;
